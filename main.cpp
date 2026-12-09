@@ -26,7 +26,7 @@ int main() {
       for (uint32_t i = 0u; i < deg[E]; ++i) {
           const Edges& e = adj[E][i];
           std::cout << "  -> " << e.to
-                    << " (" << e.dist << ")\n";
+                    << " (" << e.dist << ")\n ";
       }
   
 }
