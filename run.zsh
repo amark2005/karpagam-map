@@ -6,3 +6,4 @@ clang++ -std=c++26 main.cpp  -g -O0 -fno-omit-frame-pointer -IInclude \
 
 
 ./a.out
+uv run map.py

@@ -88,3 +88,27 @@ inline void print_map(const Edges adj[Pathmap::NUM_NODES][Pathmap::MAX_DEG],
   }
   std::println("========================\n");
 }
+
+// Ai generated Block for python integration
+inline void dump_json(const Edges adj[Pathmap::NUM_NODES][Pathmap::MAX_DEG],
+                      const uint32_t deg[Pathmap::NUM_NODES]) {
+  std::printf("{\"nodes\":[");
+  for (uint32_t u = 0u; u < Pathmap::NUM_NODES; ++u) {
+    if (u) std::putchar(',');
+    std::printf("{\"id\":%u,\"name\":\"%s\"}", u, node_name(u));
+  }
+  std::printf("],\"edges\":[");
+  bool first = true;
+  for (uint32_t u = 0u; u < Pathmap::NUM_NODES; ++u) {
+    for (uint32_t i = 0u; i < deg[u]; ++i) {
+      uint32_t v = adj[u][i].to;
+      if (u < v) {
+        if (!first) std::putchar(',');
+        first = false;
+        std::printf("{\"u\":%u,\"v\":%u,\"w\":%.2f}",
+                    u, v, adj[u][i].dist);
+      }
+    }
+  }
+  std::printf("]}\n");
+}

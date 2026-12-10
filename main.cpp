@@ -24,6 +24,8 @@ int main() {
 
   //prints a visual map for understanding purpose during devtime
   print_map(adj,deg);
+  //dumps outstream into a json
+  dump_json(adj,deg);
   return 0;
   
 }
