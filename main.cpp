@@ -22,11 +22,8 @@ int main() {
   bidir(adj, deg, Z, R, 114.0);
   bidir(adj, deg, R, E, 120.0);
 
-  std::cout << node_name(E) << " neighbors:\n";
-      for (uint32_t i = 0u; i < deg[E]; ++i) {
-          const Edges& e = adj[E][i];
-          std::cout << "  -> " << e.to
-                    << " (" << e.dist << ")\n ";
-      }
+  //prints a visual map for understanding purpose during devtime
+  print_map(adj,deg);
+  return 0;
   
 }
