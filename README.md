@@ -50,7 +50,7 @@ A campus navigation and graph visualization tool for Karpagam campus. It models 
    ```
 
 2. **Build and run:**
-3. ```bash
+```bash
    chmod +x run.zsh
    ./run.zsh
 ```
