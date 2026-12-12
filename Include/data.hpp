@@ -14,7 +14,8 @@ enum Node : uint32_t {
   R = 7u, // ragavendra xerox
   X = 8u, // router dummy
   Y = 9u, // router dummy
-  Z = 10u // router dummy
+  Z = 10u, // router dummy
+  EE=11u //E Block
 };
 
 class Edges {
@@ -25,8 +26,8 @@ public:
 
 class Pathmap {
 public:
-  static constexpr uint32_t NUM_NODES = 11u;
-  static constexpr uint32_t MAX_DEG = 11;
+  static constexpr uint32_t NUM_NODES = 12u;
+  static constexpr uint32_t MAX_DEG = 12;
 
 private:
 };
@@ -55,6 +56,8 @@ inline const char *node_name(uint32_t id) {
     return "Router Y";
   case Z:
     return "Router Z";
+  case EE:
+    return "E-Block";  
   default:
     return "Unknown";
   }

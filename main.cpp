@@ -21,6 +21,7 @@ int main() {
   bidir(adj, deg, X, Y, 112.8);
   bidir(adj, deg, Z, R, 114.0);
   bidir(adj, deg, R, E, 120.0);
+  bidir(adj,deg,R,EE,120.0);
 
   //prints a visual map for understanding purpose during devtime
   print_map(adj,deg);
