@@ -78,6 +78,15 @@ A campus navigation and graph visualization tool for Karpagam campus. It models 
    uv run map.py
    ```
 
+```bash
+# Debian
+sudo apt update && sudo apt install -y clang curl python3
+
+# Install uv
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+
 ---
 
 ## 🗺️ Output
